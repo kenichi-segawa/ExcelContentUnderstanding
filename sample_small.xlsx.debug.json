@@ -1,0 +1,18 @@
+{
+  "analyzerId": "prebuilt-layout",
+  "apiVersion": "2025-11-01",
+  "createdAt": "2026-05-19T19:22:44Z",
+  "stringEncoding": "codePoint",
+  "warnings": [],
+  "contents": [
+    {
+      "path": "input1",
+      "markdown": "# Employee List\n\n| Employee ID | Full Name | Department | Salary (USD) | Status |\n| - | - | - | - | - |\n| EMP-1001 | Employee 1 | Finance | 60118 | Active |\n| EMP-1002 | Employee 2 | Engineering | 62994 | Active |\n| EMP-1003 | Employee 3 | Sales | 97632 | Inactive |\n| EMP-1004 | Employee 4 | Finance | 83324 | Inactive |\n| EMP-1005 | Employee 5 | Engineering | 107175 | Inactive |\n| EMP-1006 | Employee 6 | Sales | 117528 | Active |\n| EMP-1007 | Employee 7 | Sales | 72800 | Active |\n| EMP-1008 | Employee 8 | Sales | 81748 | Active |\n| EMP-1009 | Employee 9 | Operations | 55253 | Active |\n| EMP-1010 | Employee 10 | Finance | 91126 | Inactive |\n",
+      "kind": "document",
+      "startPageNumber": 1,
+      "endPageNumber": 1,
+      "analyzerId": "prebuilt-layout",
+      "mimeType": "application/zip"
+    }
+  ]
+}
